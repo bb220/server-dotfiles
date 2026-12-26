@@ -1,6 +1,6 @@
 # Server dotfiles
 
-Lightweight Zsh configuration for Debian servers. The yellow `[server]` prompt shows your username, hostname and current directory.
+Lightweight Zsh configuration for linux servers. The yellow `[server]` prompt shows your username, hostname and current directory.
 
 ## Install
 
